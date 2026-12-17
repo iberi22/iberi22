@@ -1,35 +1,58 @@
-# Brahyan Belalcázar — @iberi22 · "ElBeRi" 👋
+# Brahyan Belalcázar — @iberi22
 
-[![Disponible para trabajar](https://img.shields.io/badge/Disponible_para_trabajar-S%C3%AD-brightgreen?style=flat-square)](https://iberi22.github.io/portfolio-iberi22/agenda)
-[![Portafolio](https://img.shields.io/badge/Portafolio-iberi22.github.io-22d3ee?style=flat-square)](https://iberi22.github.io/portfolio-iberi22)
+[![Disponible para empleo](https://img.shields.io/badge/Disponible-Full--Stack_%26_Sistemas_IA-16A34A?style=flat-square)](https://www.linkedin.com/in/brahyansbr)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-in%2Fbrahyansbr-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/brahyansbr)
-[![Telegram](https://img.shields.io/badge/Telegram-@BeRi0n3-blue?style=flat-square&logo=telegram)](https://t.me/BeRi0n3)
+[![Telegram](https://img.shields.io/badge/Telegram-@BeRi0n3-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/BeRi0n3)
 [![Email](https://img.shields.io/badge/Email-iberi22%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:iberi22@gmail.com)
 
-🌐 **Idiomas:**  
-[English](README.md) · [Español](README.es.md) · [中文 (Chinese)](README.zh.md) · [हिन्दी (Hindi)](README.hi.md) · [العربية (Arabic)](README.ar.md) · [বাংলা (Bengali)](README.bn.md) · [Português](README.pt.md) · [Русский (Russian)](README.ru.md) · [اردو (Urdu)](README.ur.md) · [Français (French)](README.fr.md) · [Deutsch](README.de.md) · [日本語 (Japanese)](README.ja.md)
+[English](README.md) · [Español](README.es.md) · [Portafolio](https://iberi22.github.io/)
 
 ---
 
-### **Ingeniero de Software Full-Stack & Sistemas — 10+ Años en Producción**
-*Disponible para roles de liderazgo técnico, arquitectura de sistemas y desarrollo Full-Stack senior.*
+**Ingeniero de Software Senior Full-Stack, Sistemas (Rust / TypeScript) y Automatización con IA** — Cali, Colombia. Disponible para roles full-time remotos o híbridos.
 
-> Comprometido con el avance de la tecnología y consciente de que la información y el conocimiento dependen de ello, estoy aprovechando el nuevo paradigma de desarrollo con **agentes e inteligencia artificial** para iterar y crear soluciones de última tecnología para el bienestar de todos los humanos. La preservación de nuestra especie depende de mantener el **origen de la información intacto**, así podremos abarcar más horizonte en el conocimiento usando la tecnología para impulsar que **todos los humanos podamos acceder al conocimiento de otros humanos** usando el **internet y las blockchain**.
+Diseño y llevo a producción plataformas web, PWAs offline-first y flujos de automatización con IA respaldados por pruebas automatizadas, CI/CD e infraestructura eficiente en costos (Cloudflare Workers, D1, R2 y Rust).
 
-Una década convirtiendo requerimientos de negocio en software en producción — ahora acelerando la iteración con tuberías agénticas autónomas sin sacrificar calidad ni trazabilidad del origen.
+## Cómo trabajo
 
-👉 **[🔍 Explorar Portafolio Completo, Arquitectura en Detalle y Métricas →](https://iberi22.github.io/portfolio-iberi22/)**
+Construyo software con **flujos de ingeniería asistidos por IA** bajo arquitectura y control humano:
 
-Todos los proyectos, deep-dives, métricas y demos en vivo están centralizados en el portafolio. El perfil de GitHub se mantiene minimalista por diseño — el portafolio es la única fuente de verdad.
+- **Calidad verificable:** Cada entrega pasa por ramas aisladas, tests unitarios y E2E con Playwright, verificación estricta de tipos, escaneo de secretos (`gitleaks`) y revisión humana.
+- **Infraestructura eficiente:** Despliegues en el edge (Cloudflare Workers/D1/R2), almacenamiento local-first (IndexedDB/SQLite) y librerías compartidas en Svelte 5 y TypeScript.
+- **Propiedad punta a punta:** Desde motores en Rust y modelos de datos hasta interfaces responsivas, webhooks de pago y observabilidad.
 
----
+## Proyectos en producción y pilotos activos
 
-## 📬 Contacto y Asesoría Técnica
+| Proyecto | Qué es | Stack | Enlaces |
+|---|---|---|---|
+| **Hosteler-IA (Fi'ze)** | PWA offline-first para operación de restaurantes: carta QR, flujo de comandas a cocina, descuento automático de inventario por receta y registro de cobros. 1.103 tests unitarios/integración + 94 E2E Playwright. | Astro · Svelte 5 · TS · Cloudflare Workers/D1/R2 | [En vivo](https://fize.swal.network) |
+| **WorldExams / SaberParaTodos** | Plataforma gratuita de práctica de exámenes y Campus LMS para colegios (5 roles institucionales, webhook de pagos Wompi, Cloudflare D1). | Astro · Svelte 5 · TS · Cloudflare D1 | [Sitio](https://saberparatodos.space) · [Repo Open-Core](https://github.com/world-exams/world-exams.github.io) |
+| **ManteniApp** | SaaS de gestión de servicios de campo (FSM) con firmas digitales, asistencia IA y PWA offline-first. Co-operado con tripro.cl (Chile). | TypeScript · PWA · PostgreSQL | [Sitio](https://tripro.cl/manteniapp) |
+| **Gara-G** | PWA local-first de gestión de flotas vehiculares (vehículos, conductores, mantenimiento, combustible, geocercas y documentos cifrados). | Astro · Svelte 5 · TS · Yjs · Cloudflare | [Sitio](https://gara-g.swal.network) |
+| **Shelf** | PWA offline-first de punto de venta e inventario para retail, con sincronización en malla CRDT (Yjs) entre dispositivos. Parte del Cuarteto Comercial (Anillo 1). | Astro · Svelte 5 · TS · Yjs · Cloudflare | [Sitio](https://shelf.swal.network) |
+| **Veedur-IA.co** (Piloto / Congelado) | Analítica de contratación pública colombiana (SECOP II) con anonimización automática Ley 1581 (Habeas Data) y motor de afinidad. | Rust · Polars · Astro · Svelte 5 | Privado / Demo bajo solicitud |
 
-Disponible para roles de ingeniería core, asesoría técnica de arquitectura e implementación de pipelines agénticos con IA.
+## Open Source e I+D en Sistemas
 
-- 📅 **[Agendar Sesión Técnica de 60 min](https://iberi22.github.io/portfolio-iberi22/agenda)**
-- 💼 **[Perfil de LinkedIn](https://www.linkedin.com/in/brahyansbr)**
-- ✉️ **iberi22@gmail.com**
-- 💬 **Telegram:** [@BeRi0n3](https://t.me/BeRi0n3)
-- 🌐 **[Sitio Web del Portafolio](https://iberi22.github.io/portfolio-iberi22)**
+En mi tiempo personal mantengo herramientas open-source de infraestructura de agentes bajo **[SouthWest AI Labs](https://github.com/southwest-ai-labs)** (laboratorio independiente de I+D, separado de mi disponibilidad laboral full-time):
+
+| Proyecto | Qué es | Enlaces |
+|---|---|---|
+| **Xavier (`v0.2.31`)** | Motor local-first en Rust de memoria vectorial, búsqueda híbrida BM25/vector (`sqlite-vec`), CodeGraph AST y servidor MCP para agentes de código. | [Repo](https://github.com/southwest-ai-labs/xavier) |
+| **isar_agent_memory** | Motor de memoria cognitiva basada en grafos para Flutter/Dart, publicado en pub.dev. | [pub.dev](https://pub.dev/packages/isar_agent_memory) · [Repo](https://github.com/iberi22/isar_agent_memory) |
+| **Gestalt** | Orquestador CLI multi-agente en Rust con bus determinista de eventos y aislamiento de workspaces. | [Repo](https://github.com/southwest-ai-labs/gestalt) |
+| **edge-mesh** | Librería de sincronización P2P con CRDT (`Yjs`) y firmas post-cuánticas (`ML-DSA-65`). | [Repo](https://github.com/southwest-ai-labs/edge-mesh) |
+| **swal-ui** | Sistema de diseño y componentes Svelte 5 reutilizados en las aplicaciones web anteriores. | [Repo](https://github.com/southwest-ai-labs/swal-ui) |
+| **skills** | Registro unificado de 225 módulos `SKILL.md` reutilizables para agentes de desarrollo. | [Repo](https://github.com/iberi22/skills) |
+
+## Stack principal
+
+`TypeScript` · `Rust` · `Svelte 5` · `Astro` · `React` · `Dart/Flutter` · `Python` · `Cloudflare Workers / D1 / R2` · `PostgreSQL` · `SQLite` · `Playwright / Vitest` · `Docker` · `Linux / NixOS` · `Tooling de Agentes IA y MCP`
+
+## Contacto
+
+Disponible para roles **full-time de Ingeniería de Software, Full-Stack o Automatización con IA** (remoto o en Cali, Colombia):
+
+- LinkedIn: [linkedin.com/in/brahyansbr](https://www.linkedin.com/in/brahyansbr)
+- Correo: [iberi22@gmail.com](mailto:iberi22@gmail.com)
+- Telegram: [@BeRi0n3](https://t.me/BeRi0n3)
