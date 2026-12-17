@@ -25,11 +25,12 @@ Construyo software con **flujos de ingeniería asistidos por IA** bajo arquitect
 
 | Proyecto | Qué es | Stack | Enlaces |
 |---|---|---|---|
-| **Hosteler-IA (Fi'ze)** | PWA offline-first para operación de restaurantes: carta QR, flujo de comandas a cocina, descuento automático de inventario por receta y registro de cobros. 1.103 tests unitarios/integración + 94 E2E Playwright. | Astro · Svelte 5 · TS · Cloudflare Workers/D1/R2 | [Demo en vivo](https://fize-astro.iberi22.workers.dev) |
+| **Hosteler-IA (Fi'ze)** | PWA offline-first para operación de restaurantes: carta QR, flujo de comandas a cocina, descuento automático de inventario por receta y registro de cobros. 1.103 tests unitarios/integración + 94 E2E Playwright. | Astro · Svelte 5 · TS · Cloudflare Workers/D1/R2 | [En vivo](https://fize.swal.network) |
 | **WorldExams / SaberParaTodos** | Plataforma gratuita de práctica de exámenes y Campus LMS para colegios (5 roles institucionales, webhook de pagos Wompi, Cloudflare D1). | Astro · Svelte 5 · TS · Cloudflare D1 | [Sitio](https://saberparatodos.space) · [Repo Open-Core](https://github.com/world-exams/world-exams.github.io) |
 | **ManteniApp** | SaaS de gestión de servicios de campo (FSM) con firmas digitales, asistencia IA y PWA offline-first. Co-operado con tripro.cl (Chile). | TypeScript · PWA · PostgreSQL | [Sitio](https://tripro.cl/manteniapp) |
 | **Gara-G** | PWA local-first de gestión de flotas vehiculares (vehículos, conductores, mantenimiento, combustible, geocercas y documentos cifrados). | Astro · Svelte 5 · TS · Yjs · Cloudflare | [Sitio](https://gara-g.swal.network) |
-| **Veedur-IA.co** | Analítica de contratación pública colombiana (SECOP II) con anonimización automática Ley 1581 (Habeas Data) y motor de afinidad. | Rust · Polars · Astro · Svelte 5 | Privado / Demo bajo solicitud |
+| **Shelf** | PWA offline-first de punto de venta e inventario para retail, con sincronización en malla CRDT (Yjs) entre dispositivos. Parte del Cuarteto Comercial (Anillo 1). | Astro · Svelte 5 · TS · Yjs · Cloudflare | [Sitio](https://shelf.swal.network) |
+| **Veedur-IA.co** (Piloto / Congelado) | Analítica de contratación pública colombiana (SECOP II) con anonimización automática Ley 1581 (Habeas Data) y motor de afinidad. | Rust · Polars · Astro · Svelte 5 | Privado / Demo bajo solicitud |
 
 ## Open Source e I+D en Sistemas
 
@@ -37,7 +38,7 @@ En mi tiempo personal mantengo herramientas open-source de infraestructura de ag
 
 | Proyecto | Qué es | Enlaces |
 |---|---|---|
-| **Xavier (`v0.2.25`)** | Motor local-first en Rust de memoria vectorial, búsqueda híbrida BM25/vector (`sqlite-vec`), CodeGraph AST y servidor MCP para agentes de código. | [Repo](https://github.com/southwest-ai-labs/xavier) |
+| **Xavier (`v0.2.31`)** | Motor local-first en Rust de memoria vectorial, búsqueda híbrida BM25/vector (`sqlite-vec`), CodeGraph AST y servidor MCP para agentes de código. | [Repo](https://github.com/southwest-ai-labs/xavier) |
 | **isar_agent_memory** | Motor de memoria cognitiva basada en grafos para Flutter/Dart, publicado en pub.dev. | [pub.dev](https://pub.dev/packages/isar_agent_memory) · [Repo](https://github.com/iberi22/isar_agent_memory) |
 | **Gestalt** | Orquestador CLI multi-agente en Rust con bus determinista de eventos y aislamiento de workspaces. | [Repo](https://github.com/southwest-ai-labs/gestalt) |
 | **edge-mesh** | Librería de sincronización P2P con CRDT (`Yjs`) y firmas post-cuánticas (`ML-DSA-65`). | [Repo](https://github.com/southwest-ai-labs/edge-mesh) |

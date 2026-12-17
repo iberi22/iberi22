@@ -25,11 +25,12 @@ I design **AI-assisted engineering pipelines** where human architecture and auto
 
 | Project | What it is | Stack | Links |
 |---|---|---|---|
-| **Hosteler-IA (Fi'ze)** | Offline-first restaurant operations PWA: QR menus, kitchen order flow, recipe-based automatic inventory deduction, and payment tracking. 1,103 unit/integration tests + 94 Playwright E2E tests. | Astro · Svelte 5 · TS · Cloudflare Workers/D1/R2 | [Live Demo](https://fize-astro.iberi22.workers.dev) |
+| **Hosteler-IA (Fi'ze)** | Offline-first restaurant operations PWA: QR menus, kitchen order flow, recipe-based automatic inventory deduction, and payment tracking. 1,103 unit/integration tests + 94 Playwright E2E tests. | Astro · Svelte 5 · TS · Cloudflare Workers/D1/R2 | [Live](https://fize.swal.network) |
 | **WorldExams / SaberParaTodos** | Free practice-exam platform and private Campus LMS for schools (5 institutional roles, Wompi payment webhook integration, Cloudflare D1). | Astro · Svelte 5 · TS · Cloudflare D1 | [Live](https://saberparatodos.space) · [Open-Core Repo](https://github.com/world-exams/world-exams.github.io) |
 | **ManteniApp** | Industrial Field Service Management (FSM) SaaS with digital sign-offs, AI assistance, and offline-first PWA. Co-operated with tripro.cl (Chile). | TypeScript · PWA · PostgreSQL | [Live](https://tripro.cl/manteniapp) |
 | **Gara-G** | Local-first fleet management PWA (vehicles, drivers, maintenance orders, fuel logs, geofences, and encrypted documents). | Astro · Svelte 5 · TS · Yjs · Cloudflare | [Live](https://gara-g.swal.network) |
-| **Veedur-IA.co** | Colombian public procurement analytics (SECOP II) with automated Law 1581 (Habeas Data) anonymization and matchmaking engine. | Rust · Polars · Astro · Svelte 5 | Private / Demo on request |
+| **Shelf** | Offline-first retail POS & inventory PWA with Yjs CRDT mesh sync between devices. Part of the Ring 1 Commercial Quartet. | Astro · Svelte 5 · TS · Yjs · Cloudflare | [Live](https://shelf.swal.network) |
+| **Veedur-IA.co** (Pilot / Feature-Freeze) | Colombian public procurement analytics (SECOP II) with automated Law 1581 (Habeas Data) anonymization and matchmaking engine. | Rust · Polars · Astro · Svelte 5 | Private / Demo on request |
 
 ## Open-Source & Systems Engineering (R&D)
 
@@ -37,7 +38,7 @@ In my personal time, I maintain open-source developer tools and local-first AI r
 
 | Project | What it is | Links |
 |---|---|---|
-| **Xavier (`v0.2.25`)** | Local-first Rust vector memory, hybrid BM25/vector search (`sqlite-vec`), AST CodeGraph, and MCP server for AI coding agents. | [Repo](https://github.com/southwest-ai-labs/xavier) |
+| **Xavier (`v0.2.31`)** | Local-first Rust vector memory, hybrid BM25/vector search (`sqlite-vec`), AST CodeGraph, and MCP server for AI coding agents. | [Repo](https://github.com/southwest-ai-labs/xavier) |
 | **isar_agent_memory** | Local-first cognitive graph-memory engine for Flutter/Dart, published on pub.dev. | [pub.dev](https://pub.dev/packages/isar_agent_memory) · [Repo](https://github.com/iberi22/isar_agent_memory) |
 | **Gestalt** | Rust CLI multi-agent orchestrator with deterministic event bus and workspace isolation. | [Repo](https://github.com/southwest-ai-labs/gestalt) |
 | **edge-mesh** | Peer-to-peer CRDT synchronization library (`Yjs`) with post-quantum signatures (`ML-DSA-65`). | [Repo](https://github.com/southwest-ai-labs/edge-mesh) |
