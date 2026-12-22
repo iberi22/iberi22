@@ -10,6 +10,5 @@
 
 ---
 
-### WEB Full-Stack & Systems Software expert 
-
+### Senior Full-Stack & AI Systems Engineer | Local-First Architectures, Rust, TypeScript, Python & Flutter | Independent R&D at SouthWest AI Labs (SWAL)
 ---
